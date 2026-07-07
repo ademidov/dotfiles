@@ -1,0 +1,50 @@
+command = bash -lc "/opt/homebrew/bin/tmux attach || /opt/homebrew/bin/tmux new"
+
+# Font (matches iTerm "Normal Font" / "Non Ascii Font")
+font-family = "Source Code Pro for Powerline"
+font-family-bold = "Source Code Pro Bold for Powerline"
+font-family-italic = "Source Code Pro Italic for Powerline"
+font-family-bold-italic = "Source Code Pro Bold Italic for Powerline"
+font-size = 13.5
+adjust-cell-width = -5%
+adjust-cell-height = 5%
+# adjust-cell-width = 1
+# adjust-cell-height = 1
+
+# Colors (converted from Main profile.json)
+# background = #141414
+background = #000000
+foreground = #ffffd4
+cursor-color = #ffffff
+cursor-text = #000000
+selection-background = #313131
+
+palette = 0=#141414
+palette = 1=#d18357
+palette = 2=#afb97a
+palette = 3=#c2a86c
+palette = 4=#44474a
+palette = 5=#b4be7c
+palette = 6=#778385
+palette = 7=#ffffd4
+palette = 8=#262626
+palette = 9=#e58f5e
+palette = 10=#ccd88c
+palette = 11=#e2c47e
+palette = 12=#5a5e62
+palette = 13=#d0dc8e
+palette = 14=#8a989b
+palette = 15=#ffffd4
+
+# Window behavior
+macos-non-native-fullscreen = true
+window-decoration = false
+window-padding-y = 32,0
+window-padding-x = 0
+# window-padding-balance = true
+# window-padding-color = extend
+
+# Quick terminal (cmd+1 toggle, requires Accessibility permission)
+keybind = global:cmd+grave_accent=toggle_visibility
+# keybind = global:cmd+e=toggle_visibility
+macos-window-shadow = false
