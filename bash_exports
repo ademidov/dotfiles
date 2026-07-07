@@ -13,3 +13,5 @@ export GOPATH=$HOME/go
 
 export PATH="$HOME/bin:$GOPATH/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.opencode/bin:$PATH"
+export PATH="/opt/homebrew/bin:$PATH"

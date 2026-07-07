@@ -2,9 +2,9 @@
 
 sudo -v
 
-sudo scutil --set ComputerName "laptop-mbp"
-sudo scutil --set HostName "laptop-mbp"
-sudo scutil --set LocalHostName "laptop-mbp"
+sudo scutil --set ComputerName "ademidov-mbp"
+sudo scutil --set HostName "ademidov-mbp"
+sudo scutil --set LocalHostName "ademidov-mbp"
 
 ##########################
 #      General UI        #

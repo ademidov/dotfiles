@@ -1,4 +1,4 @@
-BREW_PREFIX="/usr/local"
+BREW_PREFIX="/opt/homebrew"
   [ -s $BREW_PREFIX/etc/profile.d/z.sh ] && source $BREW_PREFIX/etc/profile.d/z.sh
   [ -f $BREW_PREFIX/etc/profile.d/bash_completion.sh ] && source $BREW_PREFIX/etc/profile.d/bash_completion.sh
 unset BREW_PREFIX
@@ -31,6 +31,3 @@ eval "$(direnv hook bash)"
 # Added by OrbStack: command-line tools and integration
 # This won't be added again if you remove it.
 source ~/.orbstack/shell/init.bash 2>/dev/null || :
-
-# Bob (neovim)
-source "$HOME/.local/share/bob/env/env.sh"

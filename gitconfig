@@ -12,6 +12,7 @@
   # branch
   br = branch
   brname = rev-parse --abbrev-ref HEAD
+  brcopy = !"git branch --show-current | pbcopy && pbpaste"
 
   # diff
   # ustaged
@@ -77,6 +78,7 @@
 [user]
   name = Aleksey Demidov
   email = aleksey.dem@gmail.com
+	signingkey = 488CF7447C4D7DA6
 
 [github]
   user = ademidov
@@ -109,8 +111,8 @@
   [color "diff"]
     meta       = magenta
     frag       = magenta bold
-    old        = red bold
-    new        = blue bold
+    old        = red
+    new = green
     whitespace = red reverse
 
 [help]
